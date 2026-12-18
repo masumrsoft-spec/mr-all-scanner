@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MR All Scanner</string>
+    <string name="app_tagline">Fast, Private Document &amp; ID Scanner</string>
+    <string name="camera_permission_rationale">Camera access is required to scan documents, ID cards, and QR codes.</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="google_oauth_client_id" translatable="false">1027824280091-ih58vnaidcltj35peq3ke0q8el4aftiv.apps.googleusercontent.com</string>
+</resources>

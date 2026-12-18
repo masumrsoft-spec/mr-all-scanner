@@ -1,0 +1,6 @@
+{
+  "name": "MR All Scanner",
+  "description": "Fast, ad-free document scanner and PDF maker with 4-corner perspective crop, enhancement filters, ID card mode, QR/barcode scanner, annotations, Bengali & English OCR, and Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

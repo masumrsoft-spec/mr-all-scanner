@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep radiant magenta-pink base matching artwork -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="62"
+                android:type="radial">
+                <item android:color="#FFE61B6F" android:offset="0.0" />
+                <item android:color="#FFC10E57" android:offset="0.68" />
+                <item android:color="#FF9B0744" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Geometric origami perimeter triangles framing center glow -->
+    <path android:fillColor="#FFFF2E86" android:pathData="M0,0 L36,0 L16,32 L0,20 Z" />
+    <path android:fillColor="#FFD3125F" android:pathData="M36,0 L46,12 L16,32 Z" />
+    <path android:fillColor="#FFAD094C" android:pathData="M36,0 L66,0 L46,12 Z" />
+    <path android:fillColor="#FFFF2A83" android:pathData="M66,0 L108,0 L86,28 L46,12 Z" />
+    <path android:fillColor="#FFC50F58" android:pathData="M108,0 L108,42 L86,28 Z" />
+
+    <path android:fillColor="#FFF5257B" android:pathData="M0,20 L16,32 L0,46 Z" />
+    <path android:fillColor="#FFB40B4F" android:pathData="M0,46 L16,32 L12,72 L0,64 Z" />
+    <path android:fillColor="#FFFF3589" android:pathData="M0,64 L12,72 L24,108 L0,108 Z" />
+    <path android:fillColor="#FFD51360" android:pathData="M12,72 L30,84 L24,108 Z" />
+    <path android:fillColor="#FFED1E73" android:pathData="M24,108 L30,84 L58,108 Z" />
+    <path android:fillColor="#FFA60849" android:pathData="M30,84 L82,92 L58,108 Z" />
+    <path android:fillColor="#FFFF2C84" android:pathData="M58,108 L82,92 L108,82 L108,108 Z" />
+    <path android:fillColor="#FFDF1667" android:pathData="M86,28 L108,42 L108,82 L82,92 L94,60 Z" />
+
+    <!-- Crisp folded shadow & highlight creases -->
+    <path android:fillColor="#2A000000" android:pathData="M16,32 L46,12 L47,13.5 L17,33.5 Z" />
+    <path android:fillColor="#26000000" android:pathData="M46,12 L86,28 L85,29.5 L45.5,13.5 Z" />
+    <path android:fillColor="#24000000" android:pathData="M12,72 L30,84 L82,92 L81.5,93.5 L29,85.5 L11.5,73.5 Z" />
+    <path android:fillColor="#22FFFFFF" android:pathData="M0,20 L16,32 L15,32.8 L0,21.2 Z" />
+    <path android:fillColor="#20FFFFFF" android:pathData="M86,28 L108,42 L108,43.2 L85.5,29 Z" />
+</vector>
